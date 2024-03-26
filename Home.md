@@ -35,8 +35,9 @@ If you consider these modifications you will lose the warranty on your machine.
 
 
 The project aims to convert a Dagoma Sigma printer using Marlin as firmware, into a printer using Klipper as firmware.
-in order to gain precision and reduce carriage movement noise
-Particularity of this printer use of 3 force sensors (FSR) positioned under the plate in order to carry out bed leveling, or Bed-mesk at Klipper
+in order to gain precision and reduce carriage movement noise.
+
+Particularity of this printer use of 3 force sensors (FSR) positioned under the plate in order to carry out bed leveling, or Bed-mesh at Klipper
 with use of an analog input code adapted from Marlin.
 
 4 steps envisaged:
