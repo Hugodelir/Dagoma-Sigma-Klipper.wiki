@@ -8,7 +8,7 @@ Si vous envisager ces modifications vous perdez la garantie sur votre machine
 Le projet à pour objectif de convertir une imprimante Dagoma Sigma utilisant comme firmware Marlin, en une imprimante utilisant comme firmeware Klipper.
 afin de gagner en précision et diminuer les bruits de déplacement des chariots.
 
-Particularité de cette imprimante utilisation de 3 capteurs de force (FSR) positionnés sous le plateau afin de réaliser le bed leveling, ou Bed-mesk chez Klipper
+Particularité de cette imprimante utilisation de 3 capteurs de force (FSR) positionnés sous le plateau afin de réaliser le bed leveling, ou Bed-mesh chez Klipper
 avec utilisation d'une entrée analogique code adapté de Marlin.
 
 4 étapes envisagé :
