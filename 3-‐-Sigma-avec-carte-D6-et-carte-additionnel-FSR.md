@@ -4,6 +4,8 @@ Dans une Dagoma Sigma, remplacement de la carte mère d'origine par la dernière
 Objectif réduire le bruit de la machine.
 Toutes les modifications proposé son réversible afin de pouvoir revenir à la machine d'origine
 
+Pour une meilleur calibration de l'imprimante 3D la carte FSR doit être paramétré avec la plus haut sensibilité par mise en place de 2 cavaliers sur SN1, SN2
+
 | Type | Quantité | Description | lien |
 | --- | --- | --- | --- |
 | carte D6 | 1 | carte prélever dans le Pack Evolution DiscoUltimate > DiscoUltimate v2 TMC | [Site Dagoma](https://www.dagoma3d.com/shop/dku009049-pack-evolution-discoultimate-discoultimate-v2-tmc-56446) |
