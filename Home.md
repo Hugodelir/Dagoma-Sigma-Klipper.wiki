@@ -26,6 +26,8 @@ gain attendu sur le bruit en augmentant le nombre de micro-step, augmentation li
 4- Mécanique d'origine, pour l'électronique utilisation de la dernière carte Fystec R4 avec la carte additionnelle pour les FSR
 Gain attendu plus important sur le bruit, carte optimisé pour embarquer Klipper, form factor plus compact
 
+5‐ Bonus : Adxl
+
 Eng :
 Dagoma Sigma with Klipper
 
@@ -55,3 +57,4 @@ expected gain on noise by increasing the number of micro-steps, increase limited
 4- Original mechanics, for electronics use of the latest Fystec R4 card with the additional card for FSR
 Greater expected gain on noise, card optimized to embed Klipper, more compact form factor
 
+5‐ Bonus : Adxl
