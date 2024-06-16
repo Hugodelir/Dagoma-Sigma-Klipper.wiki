@@ -30,7 +30,7 @@ Gain attendu plus important sur le bruit, carte optimisé pour embarquer Klipper
 
 5.2‐ Bonus : Usb en façade
 
-5.3- Bonus : Ecran tactile BIGTREETECH Pi TFT43 v1.1 4.3 pouces
+5.3- Bonus : Ecran tactile 4.3 pouces
 
 Eng :
 Dagoma Sigma with Klipper
@@ -63,4 +63,6 @@ Greater expected gain on noise, card optimized to embed Klipper, more compact fo
 
 5.1‐ Bonus : Adxl
 
-5.2 ‐ Bonus : USB on the front
+5.2‐ Bonus : USB on the front
+
+5.3- Bonus : Touch screen 4.3 pouces
