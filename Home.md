@@ -28,6 +28,8 @@ Gain attendu plus important sur le bruit, carte optimisé pour embarquer Klipper
 
 5.1‐ Bonus : Adxl
 
+5.2 ‐ Bonus : Usb en façade
+
 Eng :
 Dagoma Sigma with Klipper
 
@@ -58,3 +60,5 @@ expected gain on noise by increasing the number of micro-steps, increase limited
 Greater expected gain on noise, card optimized to embed Klipper, more compact form factor
 
 5.1‐ Bonus : Adxl
+
+5.2 ‐ Bonus : USB on the front
