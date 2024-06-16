@@ -23,12 +23,14 @@ le 1 et 2 sont des preuve de concepte, pas ou peux de gain attendu coté bruit
 3- Mécanique d'origine, pour l'électronique utilisation de la dernière carte D6 avec driver TMC 2209 de chez Dagoma afin de rester dans l'echo système.
 gain attendu sur le bruit en augmentant le nombre de micro-step, augmentation limité par la chip 8 bit ATMEGA2560 utiliser sur la carte
 
-4- Mécanique d'origine, pour l'électronique utilisation de la dernière carte Fystec R4 avec la carte additionnelle pour les FSR
+4- Mécanique d'origine, pour l'électronique utilisation de la carte Fystec R4 avec la carte additionnelle pour les FSR
 Gain attendu plus important sur le bruit, carte optimisé pour embarquer Klipper, form factor plus compact
 
 5.1‐ Bonus : Adxl
 
-5.2 ‐ Bonus : Usb en façade
+5.2‐ Bonus : Usb en façade
+
+5.3- Bonus : Ecran tactile BIGTREETECH Pi TFT43 v1.1 4.3 pouces
 
 Eng :
 Dagoma Sigma with Klipper
