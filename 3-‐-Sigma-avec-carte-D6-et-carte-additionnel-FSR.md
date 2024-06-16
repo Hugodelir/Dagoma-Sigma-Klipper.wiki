@@ -27,3 +27,9 @@ Pour une meilleur calibration de l'imprimante 3D la carte FSR doit être paramé
 | Carte d'alimentation | 1 | Carte d'alimentation 12v -> 5v pour l'alimentation du Raspberry PI | [amazon](https://www.amazon.fr/dp/B089QJM8KQ?psc=1&ref=ppx_yo2ov_dt_b_product_details) |
 | Pièces à imprimer | 3 | Pièce à imprimer pour intégrer la carte D6 et additionel FSR dans le boitier chassie existant | [STL](https://github.com/Hugodelir/Dagoma-Sigma-Klipper/tree/84d3471a121b5cafe692954b85d1b777bcc42f6f/STL) |
 
+Vue intérieur de la case à  équipement avec la structure pour les nouvelle carte
+
+![Structure pour carte D6](https://github.com/Hugodelir/Dagoma-Sigma-Klipper/blob/8d4a2c85cc6b022eb31e3936134c8986aa857847/Photo/Structure%20sans%20carte.jpg)
+
+Vue d'ensemble prêt à fonctionné
+![Vue d'ensemble de la case à équipement](https://github.com/Hugodelir/Dagoma-Sigma-Klipper/blob/8d4a2c85cc6b022eb31e3936134c8986aa857847/Photo/Vue%20d'ensemble.jpg)
