@@ -58,7 +58,7 @@ Additional card used: https://github.com/JohnSL/FSR_Endstop
 3- Original mechanics, for electronics use of the latest D6 card with TMC 2209 driver from Dagoma in order to remain in the echo system.
 expected gain on noise by increasing the number of micro-steps, increase limited by the 8 bit ATMEGA2560 chip used on the card
 
-4- Original mechanics, for electronics use of the latest Fystec R4 card with the additional card for FSR
+4- Original mechanics, for electronics use of the Fystec R4 card with the additional card for FSR
 Greater expected gain on noise, card optimized to embed Klipper, more compact form factor
 
 5.1‐ Bonus : Adxl
