@@ -14,6 +14,7 @@ Pour une meilleur calibration de l'imprimante 3D la carte FSR doit être paramé
 | Vis M3-12 | 2 | Vis prélever dans le Pack Evolution DiscoUltimate > DiscoUltimate v2 TMC | Idem |
 | Vis M3-16 | 1 | Vis prélever dans le Pack Evolution DiscoUltimate > DiscoUltimate v2 TMC | Idem |
 | carte FSR | 1 | carte permetant le traitement des signaux analogique des 3 FSR et de délivrer un signal numérique type End-stop | [Site de John SL](https://github.com/JohnSL/FSR_Endstop/tree/master) |
+| Raspberry PI 3A+ | 1 | Raspberry PI 3A+ | [Elektor](https://www.elektor.fr/products/raspberry-pi-3-a-plus) |
 | Connecteur femelle Dynamic D2100 | 1 | conecteur de liaison entre le cordon de tête et la base | [farnell.com](https://fr.farnell.com/amp-te-connectivity/1-1318114-4/connecteur-male-8-voies-2-5mm/dp/3398984) |
 | Pin pour connecteur D2100 | 8 | pin pour le connecteur femelle Dynamic D2100 | [farnell.com](https://fr.farnell.com/amp-te-connectivity/1318109-1/dynamic-d-2000-tab-cont-m/dp/2442510) |
 | connecteur JST 2 pin | 1 | connecteur pour la sonde de température | [farnell.com](https://fr.farnell.com/multicomp-pro/mp001823/conn-wtb-femelle-2-voies-1-rang/dp/3287603) |
