@@ -31,5 +31,5 @@ Vue intérieur de la case à  équipement avec la structure pour les nouvelle ca
 
 ![Structure pour carte D6](https://github.com/Hugodelir/Dagoma-Sigma-Klipper/blob/8d4a2c85cc6b022eb31e3936134c8986aa857847/Photo/Structure%20sans%20carte.jpg)
 
-Vue d'ensemble prêt à fonctionné
+Vue d'ensemble prêt à fonctionner
 ![Vue d'ensemble de la case à équipement](https://github.com/Hugodelir/Dagoma-Sigma-Klipper/blob/8d4a2c85cc6b022eb31e3936134c8986aa857847/Photo/Vue%20d'ensemble.jpg)
